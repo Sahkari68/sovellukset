@@ -1,0 +1,38 @@
+{
+  "v": 1,
+  "apps": [
+    {
+      "id": "fi.talonhuoltokirja.app",
+      "name": "Talon huoltokirja",
+      "desc": "Omakotitalon huollot, kulut ja kulutus samoissa kansissa. Ilmainen.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/talonhuoltokirja.png",
+      "age": 3,
+      "android": "https://play.google.com/store/apps/details?id=fi.talonhuoltokirja.app",
+      "windows": "https://apps.microsoft.com/detail/9NG53ZWCMRWF",
+      "ios": "",
+      "web": ""
+    },
+    {
+      "id": "TÄYTÄ_SAHKOTASKUKIRJAN_PAKETTINIMI",
+      "name": "Sähkötaskukirja",
+      "desc": "TÄYTÄ lyhyt kuvaus (enintään noin 80 merkkiä).",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/sahkotaskukirja.png",
+      "age": 3,
+      "android": "https://play.google.com/store/apps/details?id=TÄYTÄ",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    },
+    {
+      "id": "TÄYTÄ_KEHUKONEEN_PAKETTINIMI",
+      "name": "Kehukone",
+      "desc": "TÄYTÄ lyhyt kuvaus.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/kehukone.png",
+      "age": 3,
+      "android": "https://play.google.com/store/apps/details?id=TÄYTÄ",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    }
+  ]
+}
