@@ -1,10 +1,27 @@
 {
   "v": 1,
+  "more": {
+    "android": "https://play.google.com/store/apps/developer?id=S%C3%A4hk%C3%B6+Turkia+Oy",
+    "windows": "",
+    "ios": "",
+    "web": ""
+  },
   "apps": [
+    {
+      "id": "fi.sahkotaskukirja",
+      "name": "Sähkötaskukirja",
+      "desc": "Sähköasentajan laskurit, taulukot ja mittauspöytäkirja. Toimii ilman verkkoa.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/sahkotaskukirja.png",
+      "age": 3,
+      "android": "https://play.google.com/store/apps/details?id=fi.sahkotaskukirja",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    },
     {
       "id": "fi.talonhuoltokirja.app",
       "name": "Talon huoltokirja",
-      "desc": "Omakotitalon huollot, kulut ja kulutus samoissa kansissa. Ilmainen.",
+      "desc": "Omakotitalon huollot, kulut ja kulutus samoissa kansissa.",
       "icon": "https://sahkari68.github.io/sovellukset/icons/talonhuoltokirja.png",
       "age": 3,
       "android": "https://play.google.com/store/apps/details?id=fi.talonhuoltokirja.app",
@@ -13,23 +30,69 @@
       "web": ""
     },
     {
-      "id": "TÄYTÄ_SAHKOTASKUKIRJAN_PAKETTINIMI",
-      "name": "Sähkötaskukirja",
-      "desc": "TÄYTÄ lyhyt kuvaus (enintään noin 80 merkkiä).",
-      "icon": "https://sahkari68.github.io/sovellukset/icons/sahkotaskukirja.png",
+      "id": "fi.talotaulu.talotaulu",
+      "name": "Talotaulu Smart",
+      "desc": "Älykoti ja energia: koko koti yhdellä silmäyksellä.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/talotaulu.png",
       "age": 3,
-      "android": "https://play.google.com/store/apps/details?id=TÄYTÄ",
+      "android": "https://play.google.com/store/apps/details?id=fi.talotaulu.talotaulu",
       "windows": "",
       "ios": "",
       "web": ""
     },
     {
-      "id": "TÄYTÄ_KEHUKONEEN_PAKETTINIMI",
-      "name": "Kehukone",
-      "desc": "TÄYTÄ lyhyt kuvaus.",
-      "icon": "https://sahkari68.github.io/sovellukset/icons/kehukone.png",
+      "id": "fi.sahkoturkia.tyot",
+      "name": "Työpino",
+      "desc": "Työt talteen, tekijälle valmiiksi ja laskutukseen. Työnhallinta yrittäjälle.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/tyopino.png",
       "age": 3,
-      "android": "https://play.google.com/store/apps/details?id=TÄYTÄ",
+      "android": "https://play.google.com/store/apps/details?id=fi.sahkoturkia.tyot",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    },
+    {
+      "id": "fi.sahkoturkia.tycoon",
+      "name": "Electrician Tycoon: Sähkömies",
+      "desc": "Peli: pyöritä omaa sähköfirmaa. Sähköfirman arkea huumorilla.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/electriciantycoon.png",
+      "age": 3,
+      "android": "https://play.google.com/store/apps/details?id=fi.sahkoturkia.tycoon",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    },
+    {
+      "id": "fi.virtapiiri.peli",
+      "name": "Virtapiiri – sähköpulmapeli",
+      "desc": "Pulmapeli: yhdistä virtapiirit ja saa lamput syttymään.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/virtapiiri.png",
+      "age": 3,
+      "hidden": true,
+      "android": "https://play.google.com/store/apps/details?id=fi.virtapiiri.peli",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    },
+    {
+      "id": "fi.yarbofinland.yarbocentral",
+      "name": "Yarbo Central",
+      "desc": "Yarbo-robotin seuranta ja hallinta Android-tabletille. Epävirallinen sovellus.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/yarbocentral.png",
+      "age": 3,
+      "android": "https://play.google.com/store/apps/details?id=fi.yarbofinland.yarbocentral",
+      "windows": "",
+      "ios": "",
+      "web": ""
+    },
+    {
+      "id": "fi.aikuistenkehukone.app",
+      "name": "Aikuisten kehukone",
+      "desc": "Kehuja ja piristystä aikuisille.",
+      "icon": "https://sahkari68.github.io/sovellukset/icons/kehukone.png",
+      "age": 18,
+      "hidden": true,
+      "android": "https://play.google.com/store/apps/details?id=fi.aikuistenkehukone.app",
       "windows": "",
       "ios": "",
       "web": ""

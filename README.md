@@ -22,7 +22,12 @@ Kun lisäät sovelluksen tai muutat listaa, muokkaa `apps.json`-tiedostoa ja tee
 | `desc` | Lyhyt kuvaus, enintään noin 80 merkkiä |
 | `icon` | Kuvakkeen osoite (PNG, neliö, esim. 192 × 192). Jos kuvake ei lataudu, näytetään nimen alkukirjain. |
 | `age` | Ikäraja kaupassa: 3, 7, 12, 16 tai 18 |
+| `hidden` | `true` piilottaa sovelluksen kaikista listoista, esim. kun se on vielä tarkastuksessa. Poista kenttä tai vaihda arvoksi `false`, kun sovellus on kaupassa. |
 | `android`, `windows`, `ios`, `web` | Kauppalinkki kullekin alustalle. Tyhjä kenttä tarkoittaa, että sovellus ei näy sillä alustalla. |
+
+Listan alussa oleva `more`-kenttä sisältää linkin kehittäjäsivulle kaupassa (painike *Kaikki sovelluksemme*). Tyhjällä alustalla painiketta ei näytetä.
+
+**Kuvakkeet:** `icons`-kansion kuvakkeet on rajattu Play-kaupan kuvakaappauksesta. Ne kelpaavat aluksi, mutta parempilaatuiset saat Play Consolesta: *Kaupan sivun asetukset → Sovelluksen kuvake* (512 × 512). Tallenna ne samoilla nimillä.
 
 ## Ikärajat
 
